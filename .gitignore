@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python testing and build files
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Raw Amazon datasets
+Tools_and_Home_Improvement.jsonl*
+meta_Tools_and_Home_Improvement.jsonl*
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Frontend dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log

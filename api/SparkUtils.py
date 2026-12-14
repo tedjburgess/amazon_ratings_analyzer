@@ -1,0 +1,28 @@
+from pyspark.sql import SparkSession
+
+class SparkUtils:
+
+    def __init__(self):
+        self.spark = None
+    
+    def start_spark_session (self):
+        self.spark = (
+            SparkSession.builder
+            .appName("AmazonReviewChecker")
+            .master("local[2]")
+            .getOrCreate()
+        )
+
+    def stop_spark_session (self):
+        if self.spark is None:
+            return False
+        else:
+            self.spark.stop()
+            self.spark = None
+            return True
+
+    def create_data_frame_from_file(self, file_location): #example: hdfs://localhost:9000/experiments/books.jsonl
+        df = self.spark.read.json(file_location)
+        return df
+
+    
