@@ -25,4 +25,8 @@ class SparkUtils:
         df = self.spark.read.json(file_location)
         return df
 
+    def create_data_frame(self, data, columns):
+        df = self.spark.createDataFrame(data, columns)
+        return df
+
     
