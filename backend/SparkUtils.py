@@ -29,4 +29,8 @@ class SparkUtils:
         df = self.spark.createDataFrame(data, columns)
         return df
 
+    def create_data_frame_from_parquet(self, file_location):
+        df = self.spark.read.parquet(file_location)
+        return df
+
     
