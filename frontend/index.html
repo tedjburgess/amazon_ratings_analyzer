@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Review Reliability Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Review Reliability Analyzer</h1>
+      <p class="subtitle">
+        How much should I trust this product's average star rating?
+      </p>
+
+      <p class="sample-label">
+        Sample data only. These numbers are made up to test the layout.
+      </p>
+
+      <form class="search" action="#" onsubmit="return false;">
+        <label for="search-input">Search for a product</label>
+        <div class="search-row">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="e.g. cordless drill"
+            disabled
+          />
+          <button type="submit" disabled>Search</button>
+        </div>
+        <p class="hint">Search is not connected yet.</p>
+      </form>
+    </header>
+
+    <main>
+      <article class="product">
+        <h2>Cordless Drill Kit <span class="tag">sample</span></h2>
+
+        <p class="summary">
+          <span class="average">4.6</span> out of 5 stars
+          <span class="count">from 5,000 reviews</span>
+        </p>
+
+        <h3>Star distribution</h3>
+        <ul class="stars">
+          <li>
+            <span class="label">5 stars</span
+            ><span class="bar"><span style="width: 80%"></span></span
+            ><span class="value">4,000</span>
+          </li>
+          <li>
+            <span class="label">4 stars</span
+            ><span class="bar"><span style="width: 10%"></span></span
+            ><span class="value">500</span>
+          </li>
+          <li>
+            <span class="label">3 stars</span
+            ><span class="bar"><span style="width: 4%"></span></span
+            ><span class="value">200</span>
+          </li>
+          <li>
+            <span class="label">2 stars</span
+            ><span class="bar"><span style="width: 2%"></span></span
+            ><span class="value">100</span>
+          </li>
+          <li>
+            <span class="label">1 star</span
+            ><span class="bar"><span style="width: 4%"></span></span
+            ><span class="value">200</span>
+          </li>
+        </ul>
+
+        <h3>Reviews per year</h3>
+        <div class="timeline">
+          <div class="year">
+            <span class="n">120</span
+            ><span class="area"
+              ><span class="col" style="height: 11%"></span></span
+            ><span class="y">2016</span>
+          </div>
+          <div class="year">
+            <span class="n">310</span
+            ><span class="area"
+              ><span class="col" style="height: 27%"></span></span
+            ><span class="y">2017</span>
+          </div>
+          <div class="year">
+            <span class="n">540</span
+            ><span class="area"
+              ><span class="col" style="height: 48%"></span></span
+            ><span class="y">2018</span>
+          </div>
+          <div class="year">
+            <span class="n">720</span
+            ><span class="area"
+              ><span class="col" style="height: 64%"></span></span
+            ><span class="y">2019</span>
+          </div>
+          <div class="year">
+            <span class="n">1,010</span
+            ><span class="area"
+              ><span class="col" style="height: 89%"></span></span
+            ><span class="y">2020</span>
+          </div>
+          <div class="year">
+            <span class="n">1,130</span
+            ><span class="area"
+              ><span class="col" style="height: 100%"></span></span
+            ><span class="y">2021</span>
+          </div>
+          <div class="year">
+            <span class="n">760</span
+            ><span class="area"
+              ><span class="col" style="height: 67%"></span></span
+            ><span class="y">2022</span>
+          </div>
+          <div class="year">
+            <span class="n">410</span
+            ><span class="area"
+              ><span class="col" style="height: 36%"></span></span
+            ><span class="y">2023</span>
+          </div>
+        </div>
+
+        <h3>How much evidence is behind this rating?</h3>
+        <p class="evidence">
+          This average is based on <strong>5,000 reviews</strong> written over
+          <strong>8 years</strong>. With this many reviews, one new review
+          hardly changes the average: even a new 1-star review would keep it at
+          4.6.
+        </p>
+      </article>
+
+      <article class="product">
+        <h2>Stud Finder <span class="tag">sample</span></h2>
+
+        <p class="summary">
+          <span class="average">5.0</span> out of 5 stars
+          <span class="count">from 3 reviews</span>
+        </p>
+
+        <h3>Star distribution</h3>
+        <ul class="stars">
+          <li>
+            <span class="label">5 stars</span
+            ><span class="bar"><span style="width: 100%"></span></span
+            ><span class="value">3</span>
+          </li>
+          <li>
+            <span class="label">4 stars</span
+            ><span class="bar"><span style="width: 0%"></span></span
+            ><span class="value">0</span>
+          </li>
+          <li>
+            <span class="label">3 stars</span
+            ><span class="bar"><span style="width: 0%"></span></span
+            ><span class="value">0</span>
+          </li>
+          <li>
+            <span class="label">2 stars</span
+            ><span class="bar"><span style="width: 0%"></span></span
+            ><span class="value">0</span>
+          </li>
+          <li>
+            <span class="label">1 star</span
+            ><span class="bar"><span style="width: 0%"></span></span
+            ><span class="value">0</span>
+          </li>
+        </ul>
+
+        <h3>Reviews per year</h3>
+        <div class="timeline">
+          <div class="year">
+            <span class="n">1</span
+            ><span class="area"
+              ><span class="col" style="height: 50%"></span></span
+            ><span class="y">2022</span>
+          </div>
+          <div class="year">
+            <span class="n">2</span
+            ><span class="area"
+              ><span class="col" style="height: 100%"></span></span
+            ><span class="y">2023</span>
+          </div>
+        </div>
+
+        <h3>How much evidence is behind this rating?</h3>
+        <p class="evidence">
+          This average is based on only <strong>3 reviews</strong>. That is very
+          little evidence: a single new 1-star review would drop the average
+          from 5.0 to 4.0.
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        Data source (planned): Amazon Reviews 2023, Tools and Home Improvement
+        (McAuley Lab). This tool does not detect fake reviews and does not judge
+        product quality.
+      </p>
+    </footer>
+  </body>
+</html>

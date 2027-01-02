@@ -1,0 +1,204 @@
+/* ===== Colours used on the whole page (change them here only) ===== */
+:root {
+  --text: #1f2933;
+  --muted: #5f6b76;
+  --background: #f5f7fa;
+  --card: #ffffff;
+  --border: #d9e0e7;
+  --bar-empty: #e4e9ee;
+  --bar-fill: #f0a500; /* star colour */
+  --time-fill: #3b6ea8; /* reviews-per-year colour */
+  --warning-bg: #fff4d6;
+  --warning-text: #7a5600;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--background);
+  line-height: 1.5;
+}
+
+.page-header,
+main,
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+h2 {
+  margin-top: 0;
+}
+h3 {
+  font-size: 1rem;
+  margin: 24px 0 8px;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.sample-label {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+.search label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.search button {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--time-fill);
+  color: #fff;
+}
+.search input:disabled,
+.search button:disabled {
+  opacity: 0.6;
+}
+.hint {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.product {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.tag {
+  font-size: 0.75rem;
+  font-weight: normal;
+  background: var(--warning-bg);
+  color: var(--warning-text);
+  padding: 2px 6px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
+.summary {
+  margin: 0;
+}
+.average {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.count {
+  display: block;
+  color: var(--muted);
+}
+
+/* ===== Star distribution: horizontal bars ===== */
+.stars {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stars li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.stars .label {
+  width: 60px;
+  flex-shrink: 0;
+}
+.stars .value {
+  width: 50px;
+  flex-shrink: 0;
+  text-align: right;
+  color: var(--muted);
+}
+
+.stars .bar {
+  flex: 1;
+  height: 14px;
+  background: var(--bar-empty);
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.stars .bar span {
+  display: block;
+  height: 100%;
+  background: var(--bar-fill);
+}
+
+/* ===== Reviews per year: vertical columns ===== */
+.timeline {
+  display: flex;
+  gap: 6px;
+}
+
+.year {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.year .area {
+  height: 140px;
+  width: 100%;
+  max-width: 48px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.year .col {
+  display: block;
+  width: 100%;
+  background: var(--time-fill);
+  border-radius: 4px 4px 0 0;
+}
+
+.year .n,
+.year .y {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.evidence {
+  margin-bottom: 0;
+}
+
+footer {
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding-bottom: 24px;
+}
