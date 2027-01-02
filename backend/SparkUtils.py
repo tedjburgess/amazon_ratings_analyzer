@@ -1,4 +1,5 @@
 from pyspark.sql import SparkSession
+from pyspark.sql import functions as F
 
 class SparkUtils:
 
@@ -32,5 +33,17 @@ class SparkUtils:
     def create_data_frame_from_parquet(self, file_location):
         df = self.spark.read.parquet(file_location)
         return df
+
+    def search_products(self, products, search_term, limit=20):
+        search_term = search_term.strip().lower()
+
+        if not search_term:
+            return products.limit(0)
+
+        results = products.filter(
+            F.lower(F.col("title")).contains(search_term)
+        )
+
+        return results.limit(limit)
 
     
